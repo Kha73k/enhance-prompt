@@ -1,0 +1,5 @@
+{
+  "name": "enhance-prompt",
+  "owner": { "name": "Kha73k" },
+  "plugins": [{ "name": "enhance-prompt", "source": "./" }]
+}
