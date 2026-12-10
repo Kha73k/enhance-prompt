@@ -2,7 +2,7 @@
 
 A mod for Claude Code that adds an **✨ Enhance prompt** button in a row above the prompt box. Type a rough draft, press the button, and the draft is rewritten in place into a clearer prompt. Nothing is sent until you press Enter, and an **Undo** button puts your original draft back.
 
-Each press makes one small Haiku call, counted in the session's usage. The rewriting instructions are the `SYSTEM` text at the top of `hooks/register.tsx`.
+Each press makes one small Sonnet call, counted in the session's usage, and sends the last six messages of the conversation along as context. The mod also registers a tool, `mcp__enhance-prompt__try`, that lets Claude run the same rewrite on a sample draft for testing. The rewriting instructions are the `SYSTEM` text at the top of `hooks/register.tsx`.
 
 ## Install
 

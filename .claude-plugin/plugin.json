@@ -1,6 +1,6 @@
 {
   "name": "enhance-prompt",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "An Enhance button above the prompt box that rewrites your draft into a clearer prompt.",
   "types": "./types/index.d.ts"
 }
