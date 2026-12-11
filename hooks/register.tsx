@@ -97,16 +97,16 @@ export const register: Register = on => {
     if (await read($, isBusy)) {
       return (
         <Box>
-          <Text dimColor>✨ Enhancing…</Text>
+          <Text dimColor>✦ Enhancing…</Text>
         </Box>
       )
     }
 
     return (
       <Box>
-        <Button key="enhance" label="✨ Enhance prompt" onPress={enhance} />
+        <Button key="enhance" label="✦ Enhance prompt" onPress={enhance} />
         {before !== null && <Text> </Text>}
-        {before !== null && <Button key="undo" label="Undo" onPress={undo} />}
+        {before !== null && <Button key="undo" label="↩ Undo" onPress={undo} />}
       </Box>
     )
   })
